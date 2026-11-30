@@ -1,0 +1,6 @@
+appId: com.ahmedhegazy.loyalty_demo_flutter
+---
+- scrollUntilVisible:
+    element: ".*WL-10-0001.*"
+    direction: DOWN
+- waitForAnimationToEnd

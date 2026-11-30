@@ -1,0 +1,16 @@
+appId: com.ahmedhegazy.loyalty_demo_flutter
+---
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+- tapOn: "رقم الموبايل"
+- inputText: "0912345678"
+- pressKey: back
+- tapOn: "إرسال كود التحقق"
+- tapOn: "كود التحقق.*"
+- inputText: "1234"
+- pressKey: back
+- tapOn: "تسجيل الدخول"
+- extendedWaitUntil:
+    visible: ".*رصيد نقاطك.*"
+    timeout: 10000

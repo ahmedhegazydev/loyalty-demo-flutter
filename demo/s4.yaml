@@ -1,0 +1,19 @@
+appId: com.ahmedhegazy.loyalty_demo_flutter
+---
+- tapOn: "إدخال رقم الإيصال"
+- tapOn: "الرقم المكتوب تحت الباركود"
+- inputText: "T0401000000005"
+- tapOn: "إضافة"
+- extendedWaitUntil:
+    visible: ".*تم بنجاح.*"
+    timeout: 10000
+- tapOn: "تمام"
+- tapOn: "إدخال رقم الإيصال"
+- tapOn: "الرقم المكتوب تحت الباركود"
+- inputText: "T0401000000006"
+- tapOn: "إضافة"
+- extendedWaitUntil:
+    visible: ".*كوبون خصم.*"
+    timeout: 10000
+- waitForAnimationToEnd
+- tapOn: "تمام"

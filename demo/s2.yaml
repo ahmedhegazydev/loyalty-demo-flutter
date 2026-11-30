@@ -1,0 +1,17 @@
+appId: com.ahmedhegazy.loyalty_demo_flutter
+---
+- tapOn: ".*امسح الإيصال.*"
+- waitForAnimationToEnd
+- tapOn:
+    text: ".*(Photo|Image|صورة).*"
+    index: 0
+- runFlow:
+    when:
+      visible: "Done"
+    commands:
+      - tapOn: "Done"
+- extendedWaitUntil:
+    visible: ".*تم بنجاح.*"
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: "تمام"

@@ -96,6 +96,8 @@ class HomeScreen extends ConsumerWidget {
       final barcodes = await scanner.processImage(InputImage.fromFilePath(photo.path));
       final text = barcodes.isEmpty ? null : barcodes.first.rawValue;
       text != null ? controller.claimReceipt(text) : controller.onBarcodeNotFound();
+    } catch (error) {
+      controller.onScanFailed(error.toString());
     } finally {
       scanner.close();
     }

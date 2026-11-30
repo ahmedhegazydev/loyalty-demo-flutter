@@ -108,6 +108,9 @@ class LoyaltyController extends Notifier<LoyaltyState> {
   void onBarcodeNotFound() =>
       state = state.copyWith(message: () => 'مقدرناش نقرا الباركود، جرّب صورة أوضح', messageIsError: true);
 
+  void onScanFailed(String reason) =>
+      state = state.copyWith(message: () => 'حصلت مشكلة في قراءة الباركود: $reason', messageIsError: true);
+
   void dismissMessage() => state = state.copyWith(message: () => null);
 
   void openCashier() => state = state.copyWith(screen: AppScreen.cashier, cashierMessage: () => null);

@@ -1,0 +1,18 @@
+appId: com.ahmedhegazy.loyalty_demo_flutter
+---
+- scrollUntilVisible:
+    element: ".*رصيد نقاطك.*"
+    direction: UP
+- tapOn: "وضع الكاشير"
+- tapOn: "كود الكوبون"
+- inputText: "WL-10-0001"
+- pressKey: back
+- tapOn: "تحقق من الكوبون"
+- extendedWaitUntil:
+    visible: ".*كوبون صالح.*"
+    timeout: 10000
+- waitForAnimationToEnd
+- tapOn: "تحقق من الكوبون"
+- extendedWaitUntil:
+    visible: ".*اتستخدم قبل كده.*"
+    timeout: 10000
